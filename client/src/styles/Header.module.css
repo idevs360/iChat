@@ -1,0 +1,52 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 2.5rem;
+}
+
+.left_wrapper {
+    display: inline-flex;
+    width: fit-content;
+    height: inherit;
+}
+
+.back_icon {
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.user_thumb,
+.user_icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: blue;
+    border-radius: 50%;
+    width: 1.3rem;
+    height: 1.3rem;
+    font-size: 0.8rem;
+}
+
+.mid_wrapper {
+    display: flex;
+    width: fit-content;
+    height: inherit;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right_wrapper {
+    width: fit-content;
+    height: inherit;
+}
+
+
+.user_name {
+    font-size: 1rem;
+}
+
+.timestamp {
+    font-size: 0.6rem;
+}
